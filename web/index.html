@@ -21,32 +21,27 @@
     <title>Who’s Afraid of The Blues</title>
     <link rel="apple-touch-icon-precomposed" href="https://afraid.blue/apple-touch-icon-precomposed.png">
         <link rel="author" href="https://alexanderchristiaanjacob.com/" title="Alexander Christiaan Jacob">
-    <link rel="alternate" href="blues.svg" type="image/svg">
+    <link rel="alternate" href="blues.svg" type="image/svg+xml">
     <link rel="canonical" href="https://afraid.blue/">
     <link rel="manifest" href="https://afraid.blue/manifest.webmanifest">
         <style>
             
     *,*::after,*::before {
-    border: 0;
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
     }
 
-    html {
-    background: white;
-    height: 100%;
+    html, body {
+        background: white;
+        height: 100%;
+        overflow: hidden;
     }
 
-    body {
-    display: flex;
-    flex-direction: column;
-    min-height: 100%;
-    }
-
-    svg {
-    flex-grow: 1;
-    height: 100%;
+    body > svg {
+        display: block;
+        height: 100%;
+        width: 100%;
     }
 
         </style>
@@ -69,24 +64,18 @@
             ],
             "artform": "website",
             "accessModeSufficient": "visual",
-            "interactivityType": "mixed"
+            "interactivityType": "expositive"
         }
     </script>
 </head>
 <body id="top">
     
-<svg viewBox="0 0 3991 1000" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 3991 1000" preserveAspectRatio="none" role="img" aria-label="Vertical colour bands proportional to the recorded user counts of social networks" xmlns="http://www.w3.org/2000/svg">
                 <rect fill="#0a66c2" x="0" y="0" height="1000" width="310"/>
                 <rect fill="#1877F2" x="310" y="0" height="1000" width="3070"/>
                 <rect fill="#000000" x="3380" y="0" height="1000" width="611"/>
                 <rect fill="#2269ca" x="3991" y="0" height="1000" width="0"/>
 </svg>
-    <div style="background:red;height:100%"></div>
 
-    <script>
-        
-    "use strict";
-
-    </script>
 </body>
 </html>
