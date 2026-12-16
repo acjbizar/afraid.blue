@@ -13,33 +13,52 @@
     "title": "Who’s Afraid of The Blues",
     "themeColor": "white",
     "image": "https://netplasticism.com/images/screenshot-1024x768-604.jpg",
-    "url": "https://afraid.blue/"
+    "url": "https://afraid.blue/",
+    "lastmod": "2026-12-16"
   },
   "body": "<h1>Who’s Afraid of The Blues</h1>",
   "blues": [
     {
-      "name" : "linkedin",
-      "users": 310,
+      "name": "linkedin",
+      "users": 433,
       "founded": 2002,
-      "color": "#0a66c2"
+      "color": "#0a66c2",
+      "usersAsOf": "2026-09-01",
+      "usersStatus": "Third-party extrapolation from H1 2026 EU DSA usage and worldwide membership; not an official global MAU figure.",
+      "usersSource": "https://www.socialmediatoday.com/news/linkedin-increases-push-against-inauthentic-activity/829385/",
+      "colorSource": "https://theuiindex.com/tools/brand-colours/linkedin"
     },
     {
       "name": "facebook",
       "users": 3070,
       "founded": 2004,
-      "color": "#1877F2"
+      "color": "#0866ff",
+      "usersAsOf": "2023-12-31",
+      "usersStatus": "Last individually reported worldwide MAU; Meta discontinued this metric in 2024.",
+      "usersSource": "https://investor.atmeta.com/investor-news/press-release-details/2024/Meta-Reports-Fourth-Quarter-and-Full-Year-2023-Results-Initiates-Quarterly-Dividend/default.aspx",
+      "colorSource": "https://getcolors.so/brand-colors/facebook"
     },
     {
       "name": "x",
-      "users": 611,
+      "users": 600,
       "founded": 2006,
-      "color": "#000000"
+      "color": "#000000",
+      "usersAsOf": "2025-04-30",
+      "usersStatus": "Rounded company executive claim of approximately 600 million; not audited. Newer combined X/Grok counts and advertising reach are not equivalent.",
+      "usersSource": "https://digiday.com/marketing/with-600-million-users-xs-linda-yaccarino-doubles-down-on-dismissing-journalism/",
+      "colorSource": "https://about.x.com/en/who-we-are/brand-toolkit"
     },
     {
       "name": "mimesia",
       "users": 0,
       "founded": 2006,
-      "color": "#2269ca"
+      "color": "#2269ca",
+      "usersStatus": "Existing placeholder; no verified MAU count supplied. Existing brand color retained."
     }
-  ]
+  ],
+  "measurement": {
+    "metric": "Worldwide monthly active users (millions), latest available standalone figures or estimates",
+    "reviewed": "2026-12-16",
+    "note": "Different observation dates and methods; not a synchronized or audited census. Mimesia's zero is an existing placeholder, not a measured count."
+  }
 }
